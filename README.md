@@ -22,9 +22,9 @@ Hi, I'm Shivank: a senior full-stack engineer by trade, and a compulsive builder
 ### Lately
 
 <!-- live:start -->
-- Latest write-up: the first one lands in December
-- `@shivumat/tokens` downloads last week: 625
-- Checked 1 December 2026 by a GitHub Action
+- Latest write-up: [Algorithms as generators: 151,513 steps in 94 MB](https://www.shivumat.me/writing/algorithms-as-generators), 9 December 2026
+- `@shivumat/tokens` downloads last week: 638
+- Checked 3 December 2026 by a GitHub Action
 <!-- live:end -->
 
 <sub>Retired: [Check Is It AI](https://www.shivumat.me/#work-check-is-it-ai) and [LiquidHQ](https://www.shivumat.me/#work-liquidhq), switched off in November 2026 to stop paying for servers. The write-ups stay.</sub>
