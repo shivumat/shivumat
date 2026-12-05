@@ -23,8 +23,8 @@ Hi, I'm Shivank: a senior full-stack engineer by trade, and a compulsive builder
 
 <!-- live:start -->
 - Latest write-up: [Algorithms as generators: 151,513 steps in 94 MB](https://www.shivumat.me/writing/algorithms-as-generators), 9 December 2026
-- `@shivumat/tokens` downloads last week: 337
-- Checked 4 December 2026 by a GitHub Action
+- `@shivumat/tokens` downloads last week: 134
+- Checked 5 December 2026 by a GitHub Action
 <!-- live:end -->
 
 <sub>Retired: [Check Is It AI](https://www.shivumat.me/#work-check-is-it-ai) and [LiquidHQ](https://www.shivumat.me/#work-liquidhq), switched off in November 2026 to stop paying for servers. The write-ups stay.</sub>
